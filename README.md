@@ -29,8 +29,8 @@
 <img width="1019" height="399" alt="image" src="https://github.com/user-attachments/assets/bbc64dfd-cb54-4f9b-b78c-77fad6185658" />
 
 
-### Name:M JEEVAN
-### Register Number: 26019416
+### Name:MANOJ.B
+### Register Number: 26011811
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
